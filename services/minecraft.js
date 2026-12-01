@@ -134,7 +134,7 @@ function createDashboard(data, serverAddress, guildId) {
     }
 
     embed.setFooter({
-        text: 'SNUF OPERATING SYSTEMS | Painel de Monitoramento'
+        text: 'MOJAVE OPERATING SYSTEMS | Painel de Monitoramento'
     });
 
     embed.setTimestamp();

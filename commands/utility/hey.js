@@ -6,7 +6,7 @@ const { parseAiReply } = require('../../services/aiReply');
 module.exports = {
     data: new SlashCommandBuilder()
         .setName('hey')
-        .setDescription('Converse com o Snuf.')
+        .setDescription('Converse com o Mojave.')
         .addStringOption(option =>
             option
                 .setName('mensagem')
@@ -52,10 +52,10 @@ module.exports = {
                 }))
             });
         } catch (error) {
-            console.error('Erro ao conversar com o Snuf:', error);
+            console.error('Erro ao conversar com o Mojave:', error);
 
             await interaction.editReply(
-                'O Snuf está com problemas para responder agora.'
+                'O Mojave está com problemas para responder agora.'
             );
         }
     }

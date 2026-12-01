@@ -1,5 +1,5 @@
 {
-  "name": "snuf",
+  "name": "mojave",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/murof-republic/snuf.git"
+    "url": "git+https://github.com/murof-republic/mojave.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/murof-republic/snuf/issues"
+    "url": "https://github.com/murof-republic/mojave/issues"
   },
-  "homepage": "https://github.com/murof-republic/snuf#readme",
+  "homepage": "https://github.com/murof-republic/mojave#readme",
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1135.0",
     "@azure/ai-projects": "^2.5.0",

@@ -20,7 +20,7 @@ module.exports = {
             message.guild.id !== process.env.DISCORD_GUILD_ID
         ) return;
 
-        const match = message.content.match(/\bsnuf\b/i);
+        const match = message.content.match(/\b(?:mojave|jave)\b/i);
         const mentioned = message.mentions.has(message.client.user);
 
         let reply = false;

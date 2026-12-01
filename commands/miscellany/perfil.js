@@ -130,7 +130,7 @@ module.exports = {
 					}
 				)
 				.setFooter({
-					text: `SNUF OPERATING SYSTEMS | ID: ${member.id}`
+					text: `MOJAVE OPERATING SYSTEMS | ID: ${member.id}`
 				})
 				.setTimestamp();
 

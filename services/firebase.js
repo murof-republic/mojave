@@ -24,20 +24,20 @@ const serviceAccount = {
 	privateKey: process.env.FIREBASE_PRIVATE_KEY.replace(/\\n/g, '\n')
 };
 
-let snufApp;
+let mojaveApp;
 
 try {
-	snufApp = initializeApp({
+	mojaveApp = initializeApp({
 		credential: cert(serviceAccount),
-	}, 'snuf');
+	}, 'mojave');
 
-	console.log('[FIREBASE] Snuf inicializado com sucesso');
+	console.log('[FIREBASE] Mojave inicializado com sucesso');
 } catch (error) {
-	console.error('[FIREBASE] Erro ao inicializar Snuf:', error.message);
+	console.error('[FIREBASE] Erro ao inicializar Mojave:', error.message);
 	throw error;
 }
 
-const db = getFirestore(snufApp);
+const db = getFirestore(mojaveApp);
 
 const murofServiceAccount = {
 	projectId: process.env.MUROF_FIREBASE_PROJECT_ID,
